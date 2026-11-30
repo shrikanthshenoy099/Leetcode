@@ -42,6 +42,7 @@
 | [0621-task-scheduler](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0706-design-hashmap) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0845-longest-mountain-in-array](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0845-longest-mountain-in-array) |
 | [0875-koko-eating-bananas](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -117,6 +118,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0374-guess-number-higher-or-lower](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/shrikanthshenoy099/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/shrikanthshenoy099/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Hash Table
